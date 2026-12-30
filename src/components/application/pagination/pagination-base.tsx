@@ -217,7 +217,7 @@ const Trigger: FC<TriggerProps> = ({ children, style, className, asChild = false
         if (isDisabled) return;
 
         const newPage = direction === "prev" ? currentPage - 1 : currentPage + 1;
-        onPageChange?.(newPage);
+        onPageChange(newPage);
     };
 
     const computedClassName = typeof className === "function" ? className({ isDisabled }) : className;
@@ -288,7 +288,7 @@ const PaginationItem = ({ value, isCurrent, children, style, className, ariaLabe
     const isSelected = isCurrent;
 
     const handleClick = () => {
-        onPageChange?.(value);
+        onPageChange(value);
     };
 
     const computedClassName = typeof className === "function" ? className({ isSelected }) : className;
