@@ -1,5 +1,4 @@
-import type { ReactNode, Ref } from "react";
-import React from "react";
+import type { CSSProperties, ReactNode, Ref } from "react";
 import type { TextAreaProps as AriaTextAreaProps, TextFieldProps as AriaTextFieldProps } from "react-aria-components";
 import { TextArea as AriaTextArea, TextField as AriaTextField } from "react-aria-components";
 import { HintText } from "@/components/base/input/hint-text";
@@ -26,7 +25,7 @@ export const TextAreaBase = ({ className, size = "md", ...props }: TextAreaBaseP
                 {
                     "--resize-handle-bg": getResizeHandleBg("#D5D7DA"),
                     "--resize-handle-bg-dark": getResizeHandleBg("#373A41"),
-                } as React.CSSProperties
+                } as CSSProperties
             }
             className={(state) =>
                 cx(

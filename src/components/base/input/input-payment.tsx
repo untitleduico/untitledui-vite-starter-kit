@@ -107,7 +107,7 @@ export const PaymentInput = ({
         // Remove all non-numeric characters
         value = value.replace(/\D/g, "");
 
-        onChange?.(value || "");
+        onChange?.(value);
     });
 
     const card = detectCardType(cardNumber);

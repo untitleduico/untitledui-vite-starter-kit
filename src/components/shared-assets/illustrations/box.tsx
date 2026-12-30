@@ -14,7 +14,7 @@ export const BoxIllustration = ({ size = "lg", ...otherProps }: IllustrationProp
     return <Pattern {...otherProps} />;
 };
 
-export const sm = ({
+const sm = ({
     className,
     svgClassName,
     childrenClassName,
@@ -95,7 +95,7 @@ export const sm = ({
     );
 };
 
-export const md = ({
+const md = ({
     className,
     svgClassName,
     childrenClassName,
@@ -176,7 +176,7 @@ export const md = ({
     );
 };
 
-export const lg = ({
+const lg = ({
     className,
     svgClassName,
     childrenClassName,
